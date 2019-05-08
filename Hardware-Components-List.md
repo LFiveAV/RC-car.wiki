@@ -1,0 +1,1 @@
+Listed are the HW components of RC car.
